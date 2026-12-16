@@ -7,7 +7,8 @@
 
 1er run : 
 maven cache is not found
-Il a installé le cache maven au premier run c'est pour ça que le 1er run a prit plus de temps \n
+Il a installé le cache maven au premier run c'est pour ça que le 1er run a prit plus de temps
+
 2e run : 
 Cache restored successfully
 Cache restored from key: setup-java-Linux-x64-maven-d487742443d557c93d7fb93a80484cbf4450c57ce808688bc68ea41629cddc6f
