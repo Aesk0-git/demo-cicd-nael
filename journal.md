@@ -39,3 +39,9 @@ voici le resultat du https://localhost:8080/version : {"version":"0.1.0-SNAPSHOT
 
 ### Etape 4.10 :
 Prediction : Je pense que le job sera en vert car il va utiliser le chemin donné pour aller trouver le fichier, il ne va pas le trouver va faire un log comme quoi il n'a pas trouvé mais va continuer les prochaines etapes.
+
+warning apres action :
+build (25)
+No files were found with the provided path: un_dossier/demo-cicd-*.jar. No artifacts will be uploaded.
+
+Donc ma prediction etait bonne !!!
