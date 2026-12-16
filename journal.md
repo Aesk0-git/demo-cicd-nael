@@ -33,3 +33,9 @@ Erreur :
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.15.0:compile (default-compile) on project demo-cicd: Fatal error compiling: error: release version 25 not supported -> [Help 1]
 
 vu qu'on a demander à faire un programme compatible avec java 25 alors qu'on a ici une machine avec du java 21 alors forcement il ne comprend pas les nouveauté du java 25.
+
+### Etape 4.9 :
+voici le resultat du https://localhost:8080/version : {"version":"0.1.0-SNAPSHOT"} donc le /version répond bien.
+
+### Etape 4.10 :
+Prediction : Je pense que le job sera en vert car il va utiliser le chemin donné pour aller trouver le fichier, il ne va pas le trouver va faire un log comme quoi il n'a pas trouvé mais va continuer les prochaines etapes.
