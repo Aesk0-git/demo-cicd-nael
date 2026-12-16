@@ -28,3 +28,8 @@ Il a pu utiliser le cache maven d'installé au 1er run plutot que de l'installer
 Prediction :
 
 vu qu'on a modifié le pom.xml alors c'est la 25 qui devrait encore compiler et plus la 21 car c'est le pom.xml qui "guide" maven
+
+Erreur :
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.15.0:compile (default-compile) on project demo-cicd: Fatal error compiling: error: release version 25 not supported -> [Help 1]
+
+vu qu'on a demander à faire un programme compatible avec java 25 alors qu'on a ici une machine avec du java 21 alors forcement il ne comprend pas les nouveauté du java 25.
