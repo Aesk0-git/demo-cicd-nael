@@ -124,3 +124,11 @@ Diagnostic : Spotbugs est pas content car on compare deux String avec le == au l
 
 ### Etape 4.13 :
 le verify a bien fonctionné (BUILD SUCCESS)
+
+### Etape 6.18 :
+    [WARNING] Rule violated for class org.sebsy.cicd.Version: instructions covered ratio is 0.60, but expected minimum is 0.
+
+sur la PR on voit bien :
+
+all checks have failed, 2 failing checks, CI / build (21) (pull_request), CI / build (25) (pull_request), et le bouton Merge pull request ets bien grisé et non cliquable.
+
