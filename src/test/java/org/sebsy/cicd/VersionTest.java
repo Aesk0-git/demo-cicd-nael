@@ -63,4 +63,24 @@ class VersionTest {
   void compare_major_takes_precedence() {
     assertTrue(Version.parse("2.0.0").compareTo(Version.parse("1.99.99")) > 0);
   }
+
+  @Test
+  @DisplayName("a fix only increments the patch")
+  void next_patch_increments_patch() {
+    Version next = Version.parse("1.4.2").nextPatch();
+
+    assertEquals("1.4.3", next.toString());
+  }
+
+  @Test
+  @DisplayName("negative version numbers are rejected")
+  void negative_version_is_rejected() {
+    assertThrows(IllegalArgumentException.class, () -> new Version(-1, 0, 0));
+  }
+
+  @Test
+  @DisplayName("non-numeric version parts are rejected")
+  void parse_rejects_non_numeric_parts() {
+    assertThrows(IllegalArgumentException.class, () -> Version.parse("1.a.2"));
+  }
 }
