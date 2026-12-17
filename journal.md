@@ -45,3 +45,47 @@ build (25)
 No files were found with the provided path: un_dossier/demo-cicd-*.jar. No artifacts will be uploaded.
 
 Donc ma prediction etait bonne !!!
+
+
+## TP 08
+### Etape 1.1 :
+1er test :
+
+    @Test
+    @DisplayName("parse reads MAJOR.MINOR.PATCH")
+    void parse_reads_the_three_numbers() {
+        Version version = Version.parse("1.4.2");   --> éxécuté
+    
+        assertEquals(1, version.major());   --> vérifié
+        assertEquals(4, version.minor());   --> vérifié
+        assertEquals(2, version.patch());   --> vérifié
+    }
+
+2eme test :
+
+    @Test
+    @DisplayName("a feature resets the patch")
+    void next_minor_resets_the_patch() {
+    Version next = Version.parse("1.4.2").nextMinor();  --> éxécuté
+    
+        assertEquals("1.5.0", next.toString()); --> vérifié
+    }
+
+3eme test :
+
+    @Test
+    @DisplayName("versions compare number by number, not as text")
+    void compare_is_numeric() {
+        assertTrue(Version.parse("1.10.0").compareTo(Version.parse("1.9.0")) > 0);  --> vérifié & éxécuté
+    }
+
+
+4eme test :
+
+    @Test
+    @DisplayName("a malformed version is rejected, never guessed")
+    void parse_rejects_garbage() {
+        assertThrows(IllegalArgumentException.class, () -> Version.parse("1.4"));   --> vérifié & éxécuté
+    }
+
+
