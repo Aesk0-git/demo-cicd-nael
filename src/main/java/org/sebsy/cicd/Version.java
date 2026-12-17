@@ -31,17 +31,33 @@ public record Version(int major, int minor, int patch) implements Comparable<Ver
     }
   }
 
+  private Version increment(int dMajor, int dMinor, int dPatch){
+    if (dMajor>0){
+      return new Version(major+dMajor,0,0);
+    }
+    if (dMinor>0){
+      return new Version(major,minor+dMinor,0);
+    }
+    return new Version(major,minor,patch+dPatch);
+  }
+
   /** A fix: only the patch moves. */
   public Version nextPatch() {
-    return new Version(major, minor, patch + 1);
+    // return new Version(major, minor, patch + 1);
+    return increment(0,0,1);
   }
 
   /** A feature: the minor moves and the patch goes back to zero. */
   public Version nextMinor() {
-    return new Version(major, minor + 1, 0);
+    // return new Version(major, minor + 1, 0);
+    return increment(0,1,0);
   }
 
   // TODO (TP 08): nextMajor() — a breaking change resets minor AND patch.
+  public Version nextMajor() {
+    // return new Version(major +1, 0, 0);
+    return increment(1,0,0);
+  }
 
   @Override
   public int compareTo(Version other) {

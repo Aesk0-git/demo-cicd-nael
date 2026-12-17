@@ -89,3 +89,20 @@ Donc ma prediction etait bonne !!!
     }
 
 
+### Etape 2.3 :
+Rouge : j'ai bien eu le rouge avec l'erreur cannot find symbol
+
+### Etape 2.4 :
+Vert : C'est bon je passe bien au vert car j'ai le BUILD SUCCESS à la fin du test !
+
+### Etape 2.5 :
+Refactor : j'ai fait une méthode qui permet de changer les versions
+
+### Etape 2.6 :
+test limites : j'ai bien les deux test qui fonctionne car aucune erreur lors du lancement du test (BUILD SUCCESS)
+
+le 1er test parse pour la version 0.0.0
+
+le 2e test compare la version 2.0.0 et la 1.99.99 et permet de verifier que le major passe avant le minor et le patch
+
+
