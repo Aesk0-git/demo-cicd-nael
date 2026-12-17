@@ -69,7 +69,7 @@ class VersionTest {
   void next_patch_increments_patch() {
     Version next = Version.parse("1.4.2").nextPatch();
 
-    assertEquals("1.4.3", next.toString());
+    assertEquals("9.9.9", next.toString()); //faux pour faire echouer la CI
   }
 
   @Test
@@ -81,6 +81,6 @@ class VersionTest {
   @Test
   @DisplayName("non-numeric version parts are rejected")
   void parse_rejects_non_numeric_parts() {
-    assertThrows(IllegalArgumentException.class, () -> Version.parse("1.a.2"));
+    assertThrows(IllegalArgumentException.class, () -> Version.parse("1.a.2")) ;
   }
 }
