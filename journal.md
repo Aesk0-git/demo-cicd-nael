@@ -106,3 +106,13 @@ le 1er test parse pour la version 0.0.0
 le 2e test compare la version 2.0.0 et la 1.99.99 et permet de verifier que le major passe avant le minor et le patch
 
 
+### Etape 3.7 :
+Prediction :
+
+Je pense que ca ne va pas fonctionner car on ne test pas toutes les methodes qui sont dans Version.java (comme increment, nextpatch, ...)
+
+confirmation de la prediction : [WARNING] Rule violated for class org.sebsy.cicd.Version: instructions covered ratio is 0.75, but expected minimum is 0.80
+
+On est à 75% de couverture ce qui n'est donc pas suffisant. En ajoutant 3 tests (nextPatch, catch de parse et patch de compareTo) on est passé à 96% de couverture !
+
+

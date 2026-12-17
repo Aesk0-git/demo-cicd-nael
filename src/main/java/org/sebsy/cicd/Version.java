@@ -73,4 +73,8 @@ public record Version(int major, int minor, int patch) implements Comparable<Ver
   public String toString() {
     return major + "." + minor + "." + patch;
   }
+
+  public boolean isZero(){
+    return this.toString()== "0.0.0";
+  }
 }
