@@ -115,4 +115,12 @@ confirmation de la prediction : [WARNING] Rule violated for class org.sebsy.cicd
 
 On est à 75% de couverture ce qui n'est donc pas suffisant. En ajoutant 3 tests (nextPatch, catch de parse et patch de compareTo) on est passé à 96% de couverture !
 
+### Etape 4.12 :
+    [ERROR] High: Comparison of String objects using == or != in org.sebsy.cicd.Version.isZero() [org.sebsy.cicd.Version] At Version.java:[line 78] ES_COMPARING_STRINGS_WITH_EQ
 
+    https://github.com/Aesk0-git/demo-cicd-nael/actions/runs/50101463760/job/154473938052?pr=1
+
+Diagnostic : Spotbugs est pas content car on compare deux String avec le == au lieu de .equals()
+
+### Etape 4.13 :
+le verify a bien fonctionné (BUILD SUCCESS)
